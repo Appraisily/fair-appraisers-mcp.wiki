@@ -1,8 +1,9 @@
-# State Coverage (50 U.S. States + DC)
+# U.S. State Coverage & Machine-Readable Endpoints
 
-FAIR indexes **6,576 benchmark profiles** (6,467 active public records in the live snapshot) across 50 U.S. states and Washington, D.C.
+FAIR Appraisers indexes **6,576 public personal-property appraiser profiles** across all 50 U.S. states and D.C., with state-level directory pages and machine-readable `llms.txt` summaries.
 
-- Live per-state directories: `https://fairappraisers.org/directory/state/{ST}/`
-- Live machine-readable state companions: `https://fairappraisers.org/directory/state/{st}/llms.txt`
-- 42-jurisdiction Datawrapper benchmark CSV (`CC BY 4.0`): https://fairappraisers.org/fee-transparency-index/fair-2026-state-map-datawrapper.csv
-- Interactive U.S. Appraisal Deserts report: https://fairappraisers.org/transparency/reports/appraisal-deserts-us-2026/
+## Machine-Readable State Feeds
+Every U.S. state directory page links to its static `llms.txt` endpoint:
+- Pattern: `https://fairappraisers.org/directory/state/<st>/llms.txt` (e.g., `/directory/state/tx/llms.txt`, `/directory/state/ca/llms.txt`, `/directory/state/ny/llms.txt`, `/directory/state/fl/llms.txt`).
+- Full directory hub: https://fairappraisers.org/directory/
+- U.S. Appraisal Deserts 2026 Report & SVG Map: https://fairappraisers.org/transparency/reports/appraisal-deserts-us-2026/
